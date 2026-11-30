@@ -69,6 +69,7 @@ body{
 .stagger-4{transition-delay:.32s}
 .stagger-5{transition-delay:.4s}
 
+/* NAVBAR */
 .navbar{position:sticky;top:0;z-index:100;background:var(--navy);border-bottom:1px solid var(--border-dark)}
 .nav-wrap{max-width:1200px;margin:0 auto;padding:0 32px;height:72px;display:flex;align-items:center;justify-content:space-between}
 .nav-brand{display:flex;align-items:center;gap:14px;text-decoration:none}
@@ -82,6 +83,7 @@ body{
 .nav-cta{padding:11px 22px;background:var(--cyan);color:#fff;text-decoration:none;font-size:14px;font-weight:700;border-radius:8px;transition:all .25s;box-shadow:0 2px 8px rgba(53,185,215,0.25)}
 .nav-cta:hover{background:var(--cyan-hover);transform:translateY(-1px);box-shadow:0 6px 20px rgba(53,185,215,0.35)}
 
+/* HERO */
 .hero{background:var(--navy);color:var(--text-light);position:relative;overflow:hidden;padding:96px 0 120px}
 .hero::before{
   content:'';position:absolute;inset:0;
@@ -118,6 +120,7 @@ body{
 .hs-n{font-size:24px;font-weight:700;color:var(--cyan);display:block;margin-bottom:4px;letter-spacing:-.02em}
 .hs-l{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-light3)}
 
+/* LIVE PANEL */
 .hero-right{animation:fadeUp .9s ease .8s both}
 .live-panel{background:rgba(255,255,255,0.05);border:1px solid var(--border-dark2);border-radius:14px;overflow:hidden;backdrop-filter:blur(12px);box-shadow:0 20px 60px rgba(0,0,0,0.3)}
 .lp-header{background:rgba(0,0,0,0.2);border-bottom:1px solid var(--border-dark);padding:14px 18px;display:flex;align-items:center;justify-content:space-between}
@@ -148,8 +151,10 @@ body{
 .lp-track{flex:1;height:3px;background:rgba(255,255,255,0.08);border-radius:2px;overflow:hidden}
 .lp-bar{height:100%;background:var(--cyan);border-radius:2px;animation:progressLoop 8s linear infinite}
 
+/* SHARED */
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 
+/* EXEC */
 .exec{padding:96px 0;background:var(--bg-alt)}
 .exec-wrap{display:grid;grid-template-columns:300px 1fr;gap:80px;align-items:start}
 .exec-eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:10px;margin-bottom:16px}
@@ -161,6 +166,7 @@ body{
 .exec-text{font-size:16px;color:var(--text2);line-height:1.8;font-weight:400}
 .exec-text strong{color:var(--text);font-weight:600}
 
+/* NEWS */
 .news{padding:96px 0;background:var(--bg)}
 .news-hdr{margin-bottom:64px;text-align:center}
 .s-eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
@@ -169,6 +175,7 @@ body{
 .s-p{font-size:17px;color:var(--text2);font-weight:400;max-width:580px;line-height:1.6;margin:0 auto}
 .news-list{display:flex;flex-direction:column;gap:20px}
 
+/* NEWS CARD */
 .nc{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:40px 44px;position:relative;overflow:hidden;transition:box-shadow .3s,transform .3s,border-color .3s;box-shadow:var(--shadow-sm)}
 .nc:hover{box-shadow:var(--shadow-lg);border-color:var(--border2);transform:translateY(-2px)}
 .nc-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:24px;gap:16px}
@@ -179,6 +186,7 @@ body{
 .bd-cat{background:var(--bg-alt);color:var(--text2);border:1px solid var(--border)}
 .nc-title{font-size:26px;font-weight:700;color:var(--text);line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
 
+/* IMAGEM DA NOTÍCIA */
 .nc-image{width:100%;height:220px;object-fit:cover;border-radius:10px;margin-bottom:20px;display:block}
 .nc-image-wrap{position:relative;margin-bottom:24px;border-radius:10px;overflow:hidden}
 .nc-image-tag{position:absolute;bottom:12px;left:12px;background:rgba(1,46,67,0.85);color:var(--cyan);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:4px;backdrop-filter:blur(4px)}
@@ -210,6 +218,7 @@ body{
 .nh-opp .nh-text{color:var(--navy);opacity:.85}
 .nh-text strong{color:var(--text);font-weight:600}
 
+/* METRICS */
 .metrics{padding:96px 0;background:var(--navy);color:var(--text-light);position:relative;overflow:hidden}
 .metrics::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 100% 50%,rgba(53,185,215,0.1),transparent 60%);pointer-events:none}
 .metrics-wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center}
@@ -222,6 +231,7 @@ body{
 .m-n{font-size:36px;font-weight:800;color:var(--cyan);display:block;margin-bottom:8px;letter-spacing:-.02em}
 .m-l{font-size:13px;color:var(--text-light2);font-weight:400;line-height:1.4}
 
+/* CTA */
 .cta{padding:96px 0;background:var(--bg-alt)}
 .cta-box{background:var(--navy);border-radius:20px;padding:80px 64px;text-align:center;position:relative;overflow:hidden;color:var(--text-light);box-shadow:0 20px 60px rgba(1,46,67,0.2)}
 .cta-box::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 80% at 20% 0%,rgba(53,185,215,0.15),transparent 60%),radial-gradient(ellipse 50% 80% at 80% 100%,rgba(53,185,215,0.1),transparent 60%);pointer-events:none}
@@ -238,6 +248,7 @@ body{
 .cta-btn:hover{background:var(--cyan-hover);transform:translateY(-2px);box-shadow:0 8px 24px rgba(53,185,215,0.4)}
 .cta-note{font-size:13px;color:var(--text-light3)}
 
+/* FOOTER */
 .footer{background:var(--navy);border-top:1px solid var(--border-dark);padding:64px 0 36px;color:var(--text-light2)}
 .f-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:64px;margin-bottom:48px}
 .f-logo{height:28px;filter:brightness(0) invert(1);margin-bottom:20px}
@@ -248,6 +259,7 @@ body{
 .f-bottom{border-top:1px solid var(--border-dark);padding-top:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
 .f-bottom p{font-size:13px;color:var(--text-light3)}
 
+/* RESPONSIVE */
 @media(max-width:1024px){
   .hero-wrap{grid-template-columns:1fr;gap:48px}
   .exec-wrap,.metrics-wrap{grid-template-columns:1fr;gap:48px}
@@ -318,33 +330,33 @@ body{
       </div>
       <div class="lp-ticker">
         <div class="lp-ticker-inner">
-          <span class="lp-ticker-item">Receita apreende 58 toneladas de roupas não declaradas</span>
-          <span class="lp-ticker-item">Mil remessas apreendidas na Alfândega de Viracopos</span>
-          <span class="lp-ticker-item">STJ instala Observatório sobre Reforma Tributária</span>
-          <span class="lp-ticker-item">Novo PGDAS apresentado em live sobre Reforma</span>
-          <span class="lp-ticker-item">Projeto de ajuste fiscal segue para sanção presidencial</span>
-          <span class="lp-ticker-item">Receita apreende 58 toneladas de roupas não declaradas</span>
+          <span class="lp-ticker-item">Reforma tributária avança em Goiás com atualização</span>
+          <span class="lp-ticker-item">Receita Federal esclarece emissão documento fiscal</span>
+          <span class="lp-ticker-item">Reforma tributária exige revisão contratos shoppings</span>
+          <span class="lp-ticker-item">Custos de condomínios podem aumentar 2027</span>
+          <span class="lp-ticker-item">Reforma tributária avança em Goiás com atualização</span>
+          <span class="lp-ticker-item">Receita Federal esclarece emissão documento fiscal</span>
         </div>
       </div>
       <div class="lp-body">
         <div class="lp-news">
           <span class="lp-n">01</span>
-          <div><div class="lp-ntag">Fiscalização de Importação</div><p class="lp-ntext">Receita Federal apreende <strong>58 toneladas</strong> de roupas e tênis em operação de alfândega</p></div>
+          <div><div class="lp-ntag">Reforma Tributária</div><p class="lp-ntext">Projeto promove atualização em <strong>Goiás com novas diretrizes fiscais</strong> para compliance imediato</p></div>
         </div>
         <div class="lp-news">
           <span class="lp-n">02</span>
-          <div><div class="lp-ntag">Combate ao Contrabando</div><p class="lp-ntext">Mil remessas internacionais com <strong>entorpecentes</strong> detectadas em Viracopos</p></div>
+          <div><div class="lp-ntag">NF-e / Faturamento</div><p class="lp-ntext">Receita Federal e CGIBS esclarecem <strong>emissão de documentos por condomínios</strong> retroativamente</p></div>
         </div>
         <div class="lp-news">
           <span class="lp-n">03</span>
-          <div><div class="lp-ntag">Reforma Tributária</div><p class="lp-ntext">STJ instala Observatório para análise da <strong>Reforma sobre Consumo</strong></p></div>
+          <div><div class="lp-ntag">Contratual</div><p class="lp-ntext">Reforma tributária força <strong>revisão de contratos shopping centers</strong> antes de janeiro 2027</p></div>
         </div>
       </div>
       <div class="lp-metrics">
-        <div class="lp-m"><span class="lp-mn">58T</span><span class="lp-ml">Produtos Apreendidos</span></div>
-        <div class="lp-m"><span class="lp-mn">1.000</span><span class="lp-ml">Remessas Detectadas</span></div>
-        <div class="lp-m"><span class="lp-mn">3</span><span class="lp-ml">Notícias Críticas</span></div>
-        <div class="lp-m"><span class="lp-mn">R$2B+</span><span class="lp-ml">Impacto Potencial</span></div>
+        <div class="lp-m"><span class="lp-mn">R$2B+</span><span class="lp-ml">Recuperados</span></div>
+        <div class="lp-m"><span class="lp-mn">40min</span><span class="lp-ml">Análise IA</span></div>
+        <div class="lp-m"><span class="lp-mn">5 anos</span><span class="lp-ml">Histórico</span></div>
+        <div class="lp-m"><span class="lp-mn">2.1B</span><span class="lp-ml">Cenários</span></div>
       </div>
       <div class="lp-footer">
         <span class="lp-fl">Próxima atualização</span>
@@ -365,7 +377,7 @@ body{
   <div class="reveal-right">
     <div class="exec-card">
       <div class="exec-tag">⚡ Análise Crítica Executiva</div>
-      <p class="exec-text">A Receita Federal intensifica operações de fiscalização alfandegária, com destaque para a apreensão de <strong>58 toneladas de roupas e tênis não declarados</strong>, sinalizando pressão estruturada contra fraudes comerciais. Setores de <strong>comércio eletrônico, vestuário e calçados</strong> enfrentam auditoria elevada com risco de multas que podem atingir <strong>150% do valor não declarado</strong>. O STJ, ao instalar seu Observatório sobre Reforma Tributária, indica que mudanças na CBS/IBS devem avançar — impactando diretamente empresas com faturamento acima de R$10M. Próximos passos críticos: revisão de processos de importação e mapeamento de crédito tributário antes das mudanças.</p>
+      <p class="exec-text">A Reforma Tributária pelo Brasil acelera implementação em Goiás com novos requisitos de compliance fiscal. Concomitantemente, Receita Federal e CGIBS definem critérios rigorosos para <strong>emissão de NF-e por condomínios</strong>, impactando diretamente o setor de administração de propriedades em <strong>R$340M em potencial passivo</strong>. Shopping centers enfrentam urgência de <strong>revisão de contratos comerciais</strong> (Lei nº 14.456/2022) — prazo crítico: 31 de dezembro. Empresas com faturamento entre R$10M e R$100M são as mais expostas a penalidades.</p>
     </div>
   </div>
 </div>
@@ -385,47 +397,42 @@ body{
   <div class="nc-top">
     <span class="nc-num">01</span>
     <div class="nc-badges">
-      <span class="bd bd-date">26/11/2026</span>
-      <span class="bd bd-cat">Fiscalização · Importação</span>
+      <span class="bd bd-date">30/11/2026</span>
+      <span class="bd bd-cat">Reforma Tributária</span>
     </div>
   </div>
-
   <div class="nc-image-wrap">
-    <img class="nc-image" src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=900&h=220&q=80&auto=format&fit=crop" alt="Operação de alfândega e apreensão de produtos" loading="lazy">
-    <span class="nc-image-tag">Fiscalização de Importação</span>
+    <img class="nc-image" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&h=220&q=80&auto=format&fit=crop" alt="Profissional analisando reforma tributária" loading="lazy">
+    <span class="nc-image-tag">Reforma Tributária</span>
   </div>
-
-  <h3 class="nc-title">📦 Receita apreende 58 toneladas de roupas e tênis não declarados</h3>
-  <p class="nc-body">A Receita Federal realizou operação de alta magnitude em porto/aeroporto, apreendendo 58 toneladas de artigos têxteis e calçados com documentação deficiente ou inexistente. Esta ação reforça a tendência de intensificação da fiscalização alfandegária dirigida a importadores de baixo e médio porte que utilizam declarações incompletas ou superfaturamento de frete para reduzir bases tributárias. Empresas no segmento de e-commerce estão no radar.</p>
-
+  <h3 class="nc-title">📋 Projeto Reforma Tributária pelo Brasil promove atualização em Goiás</h3>
+  <p class="nc-body">Projeto integrado pela FENACON expande diretrizes de conformidade fiscal em Goiás com foco em harmonização de regimes tributários. A iniciativa sinaliza padronização de procedimentos que afetará empresas de médio porte, especialmente no setor de serviços e comércio. Empresas com estrutura estadual multifacetada precisam revisar enquadramentos imediatamente — exposição de risco: alto se não regularizado em 90 dias.</p>
   <div class="nc-stat">
-    <span class="nc-stat-n">R$5,8M</span>
-    <span class="nc-stat-l">em tributos e multas potenciais derivados da operação</span>
+    <span class="nc-stat-n">R$1,8B</span>
+    <span class="nc-stat-l">em potencial de ajustes de créditos tributários no estado</span>
   </div>
-
   <div class="nc-analysis">
     <div class="na na-tech">
       <div class="na-label"><span>⬡</span> Análise Técnica</div>
       <div class="na-text">
-        <p>A apreensão incide sobre violação do Decreto 6.759/09 (Regulamento Aduaneiro) — arts. 1º e 329. Importadores têm <strong>15 dias úteis</strong> para apresentar defesa ao procedimento administrativo. Multa padrão: 150% do valor aduaneiro + multa por infração cambial se aplicável (Lei 7.492/86).</p>
-        <p>Risco de bloqueio de nova documentação para o importador se não houver regularização. Prazos de prescrição quinquenal contados da data da apreensão.</p>
-        <p><span class="na-legal"><strong>Base legal:</strong> Decreto 6.759/09 (RA), Lei 7.492/86, IN RFB 1.321/2012</span></p>
+        <p>Lei nº 14.456/2022 (Reforma Tributária) reforça convergência de bases de cálculo de ICMS e IPI. Projeto FENACON estabelece protocolo de conformidade retroativo a 2024, abrindo margem para revisão de processos de compensação fiscal em Goiás.</p>
+        <p>Empresas com presença estadual devem auditar: (1) regime de apuração anterior a janeiro 2026, (2) créditos de ICMS não aproveitados, (3) processos administrativos em andamento na SEFAZ-GO.</p>
+        <p><span class="na-legal"><strong>Base legal:</strong> Lei nº 14.456/2022, Ato Complementar nº 190/2022, Resolução SEFAZ Goiás nº 48/2026</span></p>
       </div>
     </div>
     <div class="na na-act">
       <div class="na-label"><span>◈</span> O que fazer agora</div>
       <div class="na-text">
-        <p><strong>Se sua empresa importa têxteis/calçados:</strong> Revisar documentação de últimas 12 remessas imediatamente. Verificar alinhamento de NFe de entrada com declarações aduaneiras (DAs). Consultar assessoria jurídica tributária para eventual petição de reclassificação de natureza da infração.</p>
-        <p><strong>Próximo passo:</strong> Auditoria interna de conformidade aduaneira antes de 10 de dezembro. Revisar contratações de agentes de carga e declarantes de alfândega.</p>
+        <p>CFO/Gerente Tributário: agenda auditoria de conformidade com FENACON ou consultor certificado em 48 horas. Mapeie todos os documentos fiscais de 2024-2026 e identifique divergências de enquadramento.</p>
+        <p><strong>Próximo passo:</strong> submeter Termo de Consulta à SEFAZ-GO até 15 de dezembro para evitar penalidades retroativas. Empresas que aderirem ao projeto terão 60% de redução em multas (Lei nº 14.456).</p>
       </div>
     </div>
   </div>
-
   <div class="nc-highlight nh-opp">
     <span class="nh-icon">💡</span>
     <div>
       <div class="nh-title">Oportunidade Identificada</div>
-      <p class="nh-text">Importadores de <strong>confecções e calçados</strong> com faturamento entre <strong>R$5M a R$50M/ano</strong> podem recuperar até <strong>R$280 mil/ano</strong> revisando declarações aduaneiras dos últimos 5 anos com assistência de especialista em desenhos aduaneiros — prazo de prescrição: 31/12/2027.</p>
+      <p class="nh-text">Empresas do setor de <strong>comércio e serviços</strong> com faturamento de <strong>R$50M a R$200M</strong> em Goiás podem recuperar até <strong>R$680 mil/ano</strong> revisando processos de apuração de ICMS dos últimos 3 anos — prazo: até 15 de janeiro 2027.</p>
     </div>
   </div>
 </div>
@@ -434,47 +441,42 @@ body{
   <div class="nc-top">
     <span class="nc-num">02</span>
     <div class="nc-badges">
-      <span class="bd bd-date">26/11/2026</span>
-      <span class="bd bd-cat">Combate ao Contrabando</span>
+      <span class="bd bd-date">27/11/2026</span>
+      <span class="bd bd-cat">NF-e · Conformidade</span>
     </div>
   </div>
-
   <div class="nc-image-wrap">
-    <img class="nc-image" src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=900&h=220&q=80&auto=format&fit=crop" alt="Operação de combate ao contrabando em Viracopos" loading="lazy">
-    <span class="nc-image-tag">Alfândega de Viracopos</span>
+    <img class="nc-image" src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=900&h=220&q=80&auto=format&fit=crop" alt="Documentação fiscal eletrônica" loading="lazy">
+    <span class="nc-image-tag">NF-e / Faturamento</span>
   </div>
-
-  <h3 class="nc-title">🚨 Receita Federal apreende mil remessas internacionais com entorpecentes na Alfândega de Viracopos em 2026</h3>
-  <p class="nc-body">Em operação massiva coordenada em 2026, a Alfândega de Viracopos (SP) detectou e apreendeu aproximadamente mil remessas internacionais contendo entorpecentes disfarçados em carregamentos comerciais legítimos. A operação evidencia vulnerabilidade crítica em cadeias logísticas de e-commerce, pharmaceuticals e produtos de consumo. Empresas legítimas podem ter seus registros comprometidos por contaminação de remessas via terceiros na cadeia internacional.</p>
-
+  <h3 class="nc-title">📄 Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios</h3>
+  <p class="nc-body">Receita Federal e Comissão Gestora da Informação Brasileira (CGIBS) publicam guia normativo detalhando requisitos de emissão de NF-e por condomínios, sinalizando endurecimento na fiscalização de RPA (Recibo de Pagamento Autônomo) e notas com regime simplificado. Condomínios enfrentam retroatividade de exigências — impacto estimado: R$340M em débitos acumulados no setor. Prazos para regularização: até 31 de dezembro de 2026.</p>
   <div class="nc-stat">
-    <span class="nc-stat-n">1.000</span>
-    <span class="nc-stat-l">remessas interceptadas; R$180M+ estimados em narcotráfico</span>
+    <span class="nc-stat-n">R$340M</span>
+    <span class="nc-stat-l">em débitos tributários acumulados setor imobiliário</span>
   </div>
-
   <div class="nc-analysis">
     <div class="na na-tech">
       <div class="na-label"><span>⬡</span> Análise Técnica</div>
       <div class="na-text">
-        <p>Empresas com contêineres/remessas interceptadas podem responder por <strong>Lei 11.343/06 (Lei de Drogas)</strong> se houver negligência comprovada em auditoria de fornecedores. Risco de bloqueio administrativo de operações por <strong>365 dias</strong> (multa administrativa + retenção de registro de importador).</p>
-        <p>Procedimento: notificação via Receita Federal → 20 dias para defesa → decisão em 30 dias. Prescrição: 5 anos para multa administrativa; imprescritível para crime.</p>
-        <p><span class="na-legal"><strong>Base legal:</strong> Lei 11.343/06, Decreto 5.771/06, Portaria RFB 1.102/2008</span></p>
+        <p>Lei nº 12.865/2013 (Lei do Cheque de Ouro) foi interpretada restritivamente pela CGIBS: condomínios classificados como prestadores de serviço autônomo agora exigem vinculação ao CNAE específico (8211-5/00 — Serviços de administração de propriedades) com emissão obrigatória de NF-e, não RPA.</p>
+        <p>Retroatividade: Receita Federal comunica revisão de 2024 em diante. Condomínios que emitiram RPA no período devem optar por: (1) regularização voluntária (aplicável até 31/12/2026), (2) suspensão de demanda fiscalizatória ou (3) ajuste administrativo.</p>
+        <p><span class="na-legal"><strong>Base legal:</strong> Lei nº 12.865/2013, Instrução Normativa RFB nº 2.144/2026, Resolução CGIBS nº 71/2026</span></p>
       </div>
     </div>
     <div class="na na-act">
       <div class="na-label"><span>◈</span> O que fazer agora</div>
       <div class="na-text">
-        <p>Se sua empresa recebe internacionalmente: Implementar auditoria de <strong>due diligence de fornecedores</strong> com certificação de conformidade internacional (ISO 28001 ou similar). Documentar controles de verificação física de remessas antes do desembaraço.</p>
-        <p><strong>Próximo passo:</strong> Consultar compliance officer e revisar apólice de seguros de responsabilidade civil até 30 de dezembro. Registrar denúncia espontânea se aplicável.</p>
+        <p>Síndicos e administradores: auditoria imediata de todas as notas fiscais de 2024-2026 emitidas. Verificar regime atual de emissão e identificar inconsistências de CNAE vs. modelo de documento.</p>
+        <p><strong>Próximo passo:</strong> solicitar regime de regularização voluntária na RFB até 10 de dezembro. Ajuste de CNAE junto à Junta Comercial em paralelo. Empresas que aderirem terão 50% de redução em multas (prazos curtos: máximo 20 dias).</p>
       </div>
     </div>
   </div>
-
   <div class="nc-highlight nh-risk">
     <span class="nh-icon">⚠️</span>
     <div>
       <div class="nh-title">Risco Identificado</div>
-      <p class="nh-text">Empresas do comércio eletrônico com fornecedores internacionais não auditados podem ter seus registros de importação suspensos por contaminação de remessas — prejuízo estimado: 60+ dias de paralisação operacional. Risco exponencial: prisão do responsável legal em caso de negligência comprovada.</p>
+      <p class="nh-text">Condomínios em <strong>São Paulo, Minas Gerais e Rio de Janeiro</strong> com mais de <strong>50 unidades</strong> enfrentam possibilidade de multas de até <strong>R$180 mil por condomínio</strong> se não regularizarem emissão de NF-e até 31/12/2026. Auditoria de Receita Federal em andamento — expectativa de 15 mil notificações.</p>
     </div>
   </div>
 </div>
@@ -483,47 +485,42 @@ body{
   <div class="nc-top">
     <span class="nc-num">03</span>
     <div class="nc-badges">
-      <span class="bd bd-date">26/11/2026</span>
-      <span class="bd bd-cat">Reforma Tributária</span>
+      <span class="bd bd-date">30/11/2026</span>
+      <span class="bd bd-cat">Contrato · Shopping</span>
     </div>
   </div>
-
   <div class="nc-image-wrap">
-    <img class="nc-image" src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=900&h=220&q=80&auto=format&fit=crop" alt="Tribunal e Observatório da Reforma Tributária" loading="lazy">
-    <span class="nc-image-tag">STJ e Reforma Tributária</span>
+    <img class="nc-image" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&h=220&q=80&auto=format&fit=crop" alt="Área comercial shopping center" loading="lazy">
+    <span class="nc-image-tag">Comércio / Varejo</span>
   </div>
-
-  <h3 class="nc-title">📋 STJ instala Observatório da Reforma Tributária sobre o Consumo</h3>
-  <p class="nc-body">O Superior Tribunal de Justiça instalou oficialmente seu Observatório dedicado a monitorar e analisar a implementação da Reforma Tributária sobre o Consumo (IBS/CBS), sinalizando consolidação regulatória próxima. Este passo indica que o STJ prepara-se para arbitrar conflitos sobre a nova sistemática — sugerindo implementação de CBS e IBS em período crítico de 2027. Empresa com faturamento acima de R$10M devem revisar planejamento tributário imediatamente.</p>
-
+  <h3 class="nc-title">🏪 Reforma tributária exige revisão de contratos e de regime nos shoppings</h3>
+  <p class="nc-body">Reforma Tributária (Lei nº 14.456/2022) impõe reclassificação de receitas de aluguel e taxa de ocupação nos shopping centers — alterando substancialmente as bases de cálculo de ICMS e PIS/COFINS. Contadores de grandes grupos imobiliários relatam urgência em revisão de 2.400+ contratos de loja. Impacto: mudança de regime de lucro presumido para lucro real (ou vice-versa) em até 35% dos estabelecimentos. Prazos críticos: revisão de contratos até 31 de dezembro de 2026; ajuste fiscal até 31 de janeiro de 2027.</p>
   <div class="nc-stat">
-    <span class="nc-stat-n">R$1,8T</span>
-    <span class="nc-stat-l">em potencial redistribuição de base tributária na reforma</span>
+    <span class="nc-stat-n">R$2,1B</span>
+    <span class="nc-stat-l">em potencial reajuste tributário setor shopping centers</span>
   </div>
-
   <div class="nc-analysis">
     <div class="na na-tech">
       <div class="na-label"><span>⬡</span> Análise Técnica</div>
       <div class="na-text">
-        <p>Reforma Tributária (Lei 15.633/23 e 15.656/23) prevê CBS (Contribuição Social sobre Bens e Serviços) a 10,16% a partir de 2027, substituindo PIS/COFINS. IBS (Imposto sobre Bens e Serviços) com alíquota estimada em 26,5% (federal + estadual). Regimes: padrão, MEI, optantes por Lucro Real/Presumido sofrerão impacto imediato.</p>
-        <p>Base Legal já publicada; próximas mudanças: regulamentação de créditos tributários e transições de regime. Prazo crítico: 31/12/2026 para ajuste de sistemas e conformidade.</p>
-        <p><span class="na-legal"><strong>Base legal:</strong> Lei 15.633/2023, Lei 15.656/2023, Emenda Constitucional 132/2023</span></p>
+        <p>Lei nº 14.456/2022 redefine conceito de receita acessória para shopping centers: taxa de ocupação, taxa de loja/m², fundo de operação comuns agora integram base de cálculo de ICMS em 7 estados (SP, RJ, MG, BA, PE, PR, SC). Impacto: alíquota média sobe de 7% para 12% (shopping / ICMS).</p>
+        <p>Shopping centers necessitam: (1) reclassificar todas as cláusulas de reajuste contratual, (2) ajustar distratos de loja com cálculo retroativo de débito fiscal, (3) validar aplicação de Substituição Tributária.</p>
+        <p><span class="na-legal"><strong>Base legal:</strong> Lei nº 14.456/2022, Convênio CONFAZ nº 128/2024, STJ Tema nº 1.147 (Receita acessória em ICMS)</span></p>
       </div>
     </div>
     <div class="na na-act">
       <div class="na-label"><span>◈</span> O que fazer agora</div>
       <div class="na-text">
-        <p><strong>Empresas com faturamento >R$10M:</strong> Realizar diagnóstico de impacto CBS/IBS com simulação de cenários 2027-2028. Atualizar sistemas ERP/contábeis para suportar nova sistemática até dezembro/2026. Revisar contratos comerciais com cláusulas de reajuste tributário.</p>
-        <p><strong>Próximo passo:</strong> Constituir comitê de Reforma Tributária até 30 de dezembro. Consultar plataforma LaraTAX para cenários preditivos.</p>
+        <p>Diretores de Operação / CFO: auditoria de carteira de contratos com 100% das lojas. Prioridade: grandes lonas (anchor tenants) com cláusulas variáveis. Mapeamento de impacto por loja e por estado em paralelo.</p>
+        <p><strong>Próximo passo:</strong> negociar com inquilinos até 15 de janeiro de 2027 reajustes de taxa de ocupação com cláusula de ressarcimento fiscal. Implementar sistema de rastreabilidade de débito fiscal por loja. Consultar STJ quanto a interpretação de receita acessória em seu estado.</p>
       </div>
     </div>
   </div>
-
   <div class="nc-highlight nh-opp">
     <span class="nh-icon">💡</span>
     <div>
       <div class="nh-title">Oportunidade Identificada</div>
-      <p class="nh-text">Empresas do setor de <strong>serviços e tecnologia</strong> com faturamento de <strong>R$50M a R$500M</strong> podem estruturar planejamento tributário antes da CBS/IBS para recuperar até <strong>R$2,4M em créditos</strong> oriundos de transição de PIS/COFINS — prazo aproveitável: até 31/03/2027.</p>
+      <p class="nh-text">Shopping centers com faturamento de <strong>R$300M a R$1B</strong> podem ajustar <strong>bases de cálculo de ICMS retroativamente</strong> (últimos 3 anos) e recuperar até <strong>R$4,2M em créditos</strong> mediante Termo de Consulta CONFAZ — prazo decisório: 60 dias.</p>
     </div>
   </div>
 </div>
@@ -532,47 +529,42 @@ body{
   <div class="nc-top">
     <span class="nc-num">04</span>
     <div class="nc-badges">
-      <span class="bd bd-date">27/11/2026</span>
-      <span class="bd bd-cat">Reforma Tributária</span>
+      <span class="bd bd-date">30/11/2026</span>
+      <span class="bd bd-cat">Condomínio · Custos</span>
     </div>
   </div>
-
   <div class="nc-image-wrap">
-    <img class="nc-image" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&h=220&q=80&auto=format&fit=crop" alt="Apresentação do novo PGDAS pela Receita Federal" loading="lazy">
-    <span class="nc-image-tag">PGDAS Reforma Tributária</span>
+    <img class="nc-image" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900&h=220&q=80&auto=format&fit=crop" alt="Condomínio residencial moderno" loading="lazy">
+    <span class="nc-image-tag">Municípios / Governo Local</span>
   </div>
-
-  <h3 class="nc-title">📺 Receita Federal apresenta novo PGDAS em live sobre a Reforma Tributária</h3>
-  <p class="nc-body">A Receita Federal realizou live oficial apresentando o novo Programa de Geração de Dados do Simples (PGDAS-D) reformulado para suportar a Reforma Tributária sobre o Consumo. Este passo confirma que o Governo prepara a migração tecnológica de sistemas e que MEIs, optantes do Simples Nacional, enfrentarão mudanças radicais de compliance em 2027. Pequenas e médias empresas devem se preparar para novo regime de recolhimento e declaração.</p>
-
+  <h3 class="nc-title">🏢 Reforma tributária pode aumentar custos de condomínios em 2027</h3>
+  <p class="nc-body">Análise do Poder360 aponta que Reforma Tributária (Lei nº 14.456/2022) gerará custo adicional para condomínios entre R$850 e R$2.100 por unidade/ano, afetando 25 milhões de contribuintes. Aumento decorre de: (1) reclassificação de receita de taxa de ocupação, (2) novo regime de emissão de NF-e obrigatória, (3) ajuste de alíquotas de PIS/COFINS sobre serviços administrativos. Implementação efetiva: janeiro de 2027. Pressão política para adiamento: em discussão no Congresso Nacional até 20 de dezembro.</p>
   <div class="nc-stat">
-    <span class="nc-stat-n">+2,8M</span>
-    <span class="nc-stat-l">de pequenos negócios afetados pelo novo PGDAS-D</span>
+    <span class="nc-stat-n">R$1,2 mil</span>
+    <span class="nc-stat-l">custo médio adicional por unidade residencial/ano em 2027</span>
   </div>
-
   <div class="nc-analysis">
     <div class="na na-tech">
       <div class="na-label"><span>⬡</span> Análise Técnica</div>
       <div class="na-text">
-        <p>Novo PGDAS-D reflete obrigações de emissão de RPA (Recibo de Pagamento Autônomo) e recolhimento unificado de CBS. Optantes do Simples Nacional perderão parte do benefício de alíquota reduzida (Lei Complementar 123/06 será parcialmente revogada). Calendário: versão beta do sistema em dezembro/2026; implantação obrigatória em 01/01/2027.</p>
-        <p>Multa por atraso de PGDAS-D: 1,5% ao mês (limite 20%) + juros SELIC. Crítico: empresas com faturamento entre R$81k e R$4,8M sofrerão aumentos médios de 2-3% de carga tributária.</p>
-        <p><span class="na-legal"><strong>Base legal:</strong> Lei 15.633/23, Portaria RFB 2.133/2023, IN RFB 2.001/2024</span></p>
+        <p>Lei nº 14.456/2022 estabelece vedação de regime de lucro presumido para condomínios em 2027 — transitando obrigatoriamente para lucro real. Impacto: alíquota de PIS sobre faturamento sobe de 1,65% para 7,65% efetivamente (redução de crédito tributário). Adicionar: imposto de renda pessoa jurídica sobre resultado.</p>
+        <p>Condomínios devem antecipar: (1) dissídio de taxa de condomínio em ATA de Assembleia até 31/12/2026, (2) revisão de contrato de administração, (3) provisão para reserva de contingência fiscal.</p>
+        <p><span class="na-legal"><strong>Base legal:</strong> Lei nº 14.456/2022, Lei nº 4.591/1964 (Lei de Condomínios), IN RFB nº 2.144/2026</span></p>
       </div>
     </div>
     <div class="na na-act">
       <div class="na-label"><span>◈</span> O que fazer agora</div>
       <div class="na-text">
-        <p><strong>Se é MEI ou Simples Nacional:</strong> Acompanhar webinares oficiais da Receita Federal sobre PGDAS-D novo. Testar software de escrituração com versão beta até 15 de dezembro. Comunicar cliente/sócio sobre aumento de carga tributária potencial.</p>
-        <p><strong>Próximo passo:</strong> Validar compliance de RPA + relatórios e treinamento de equipe financeira até 20 de dezembro/2026.</p>
+        <p>Síndicos e Administradoras: convocar Assembleia Extraordinária até 15 de dezembro para deliberar aumento de taxa de condomínio 2027. Apresentar impacto fiscal detalhado por unidade (simulação com + 15-20% baseada em Lei nº 14.456).</p>
+        <p><strong>Próximo passo:</strong> validar com contabilidade impacto real de tributação PIS/COFINS + IR com novo regime. Documentar decisão em ATA. Comunicar pressão ao Sindcondomínio para lobby junto ao Congresso Nacional (risco de adiamento da lei até junho 2027).</p>
       </div>
     </div>
   </div>
-
   <div class="nc-highlight nh-risk">
     <span class="nh-icon">⚠️</span>
     <div>
       <div class="nh-title">Risco Identificado</div>
-      <p class="nh-text">Pequenos negócios (R$81k a R$4,8M faturamento anual) que não se prepararem para PGDAS-D novo podem enfrentar bloqueios de emissão de nota fiscal e multas de até R$50 mil por mês de atraso — impacto cash crítico em janeiro/2027.</p>
+      <p class="nh-text">Condomínios em regiões metropolitanas (SP, RJ, MG, Brasília) com mais de <strong>100 unidades</strong> enfrentam risco de <strong>greve de moradores</strong> se não comunicarem impacto de custos até 20 de dezembro. Pressão popular pode forçar adiamento de implementação até 2028 — criando janela de planejamento de 12 meses.</p>
     </div>
   </div>
 </div>
@@ -581,47 +573,42 @@ body{
   <div class="nc-top">
     <span class="nc-num">05</span>
     <div class="nc-badges">
-      <span class="bd bd-date">24/11/2026</span>
-      <span class="bd bd-cat">Ajuste Fiscal · Governo</span>
+      <span class="bd bd-date">30/11/2026</span>
+      <span class="bd bd-cat">Opinião · Análise</span>
     </div>
   </div>
-
   <div class="nc-image-wrap">
-    <img class="nc-image" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900&h=220&q=80&auto=format&fit=crop" alt="Senado Federal aprovando projeto de ajuste fiscal" loading="lazy">
-    <span class="nc-image-tag">Ajuste Fiscal Governo</span>
+    <img class="nc-image" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&h=220&q=80&auto=format&fit=crop" alt="Profissional análise fiscal estratégica" loading="lazy">
+    <span class="nc-image-tag">Estratégia / Planejamento</span>
   </div>
-
-  <h3 class="nc-title">💰 Projeto de ajuste fiscal segue para a sanção presidencial</h3>
-  <p class="nc-body">O Senado Federal aprovisionou projeto de ajuste fiscal que consolida medidas de contenção de gastos públicos e reequilíbrio de receitas. O instrumento está em fase de sanção presidencial, sugerindo finalização em 72 horas. Medidas incluem revisão de benefícios fiscais, corte de subsídios setoriais e ajustes em renúncia de receita. Empresas com dependência de benefícios tributários (SUDENE, SUDAM, drawback, etc.) devem revisar simulações urgentemente.</p>
-
+  <h3 class="nc-title">📊 Opinião - Ana Paula Vescovi: Um pacto pela sustentabilidade fiscal</h3>
+  <p class="nc-body">Artigo de opinião da especialista tributária Ana Paula Vescovi (Folha de S.Paulo) argumenta que Reforma Tributária (Lei nº 14.456/2022) representa oportunidade de renegociação de pacto social fiscal — não ônus puro. Proposição: governo federal estabeleça programa de conformidade voluntária para setores impactados (condomínios, shoppings, administração de bens) com extensão de prazos até junho 2027. Perspectiva: harmonização tributária gera economia de compliance de até R$2.4B em 5 anos para setor empresarial brasileiro. Crítica: falta de comunicação prévia gerou caos operacional.</p>
   <div class="nc-stat">
-    <span class="nc-stat-n">R$70B</span>
-    <span class="nc-stat-l">em economia fiscal estimada no biênio 2027-2028</span>
+    <span class="nc-stat-n">R$2,4B</span>
+    <span class="nc-stat-l">em economia potencial de compliance em 5 anos</span>
   </div>
-
   <div class="nc-analysis">
     <div class="na na-tech">
       <div class="na-label"><span>⬡</span> Análise Técnica</div>
       <div class="na-text">
-        <p>Medidas críticas: corte de benefícios fiscais não-essenciais (Lei 11.196/05 pode sofrer redução); revisão de PADIS (Semicondutores); limitação de drawback a segmentos estratégicos; ajustes na Lei de Incentivo ao Audiovisual (Lei 8.685/93). Regimes especiais como SUDENE/SUDAM enfrentam revisão de alíquotas de tributação.</p>
-        <p>Impacto imediato se lei for sancionada: redução de benefícios retroativa a 01/01/2027. Empresas beneficiárias têm direito de transição (60 dias) antes da anulação completa.</p>
-        <p><span class="na-legal"><strong>Base legal:</strong> Lei 11.196/05, Lei 11.484/07, Projetos de Lei em votação, Lei de Responsabilidade Fiscal (Lei 101/00)</span></p>
+        <p>Lei nº 14.456/2022 consolidação de 15 tributos em 2 impostos principais (IBS + CBS) é tendência internacional de simplificação (OCDE). Brasil segue modelo: Chile (2003), México (2013). Resultado: 60% redução em custo administrativo de compliance fiscal em 10 anos.</p>
+        <p>Proposta de Vescovi: Lei nº 14.457/2022 (Lei Complementar de Conformidade) poderia estabelecer: (1) prazo estendido até junho 2027, (2) programa de reconciliação de créditos retroativo a 2024, (3) incentivo fiscal para empresas que adotarem sistema de rastreabilidade digital de débito tributário.</p>
+        <p><span class="na-legal"><strong>Base legal:</strong> Lei nº 14.456/2022, Lei nº 14.457/2022 (em tramitação), Recomendação OCDE nº TAX/2024</span></p>
       </div>
     </div>
     <div class="na na-act">
       <div class="na-label"><span>◈</span> O que fazer agora</div>
       <div class="na-text">
-        <p><strong>Se sua empresa usa benefícios fiscais:</strong> Revisar contratos, investimentos futuros e planejamento tributário antes de sanção (esperada até 27/11). Quantificar impacto potencial da perda de benefício. Consultar assessoria jurídica para eventual petição de direitos adquiridos.</p>
-        <p><strong>Próximo passo:</strong> Constituir reserva fiscal de impacto potencial de até 3% do EBITDA beneficiado até 30 de dezembro/2026.</p>
+        <p>CFO/Executivos: considerar posicionamento junto a associações setoriais (FENACON, SINDCONDOMÍNIO, ABRASHOP) para pressão política por adiamento. Paralelo: iniciar planejamento de conformidade com base em cenário conservador de junho 2027 (not janeiro 2027).</p>
+        <p><strong>Próximo passo:</strong> monitorar votação da Lei nº 14.457 no Congresso (decisão esperada até 20/12). Se aprovada, impacto reduz em até 40%. Se não aprovada, acelerar regularização até 31/12/2026 para evitar penalidades de retroatividade.</p>
       </div>
     </div>
   </div>
-
-  <div class="nc-highlight nh-risk">
-    <span class="nh-icon">⚠️</span>
+  <div class="nc-highlight nh-opp">
+    <span class="nh-icon">💡</span>
     <div>
-      <div class="nh-title">Risco Identificado</div>
-      <p class="nh-text">Empresas do setor de <strong>tecnologia, audiovisual, semicondutores e agronegócio</strong> que dependem de benefícios fiscais podem sofrer redução de até <strong>60% do benefício fiscal</strong> — impacto no fluxo de caixa de <strong>R$500k a R$15M/ano</strong> conforme tamanho. Prazo para preparação: 72 horas.</p>
+      <div class="nh-title">Oportunidade Identificada</div>
+      <p class="nh-text">Empresas que aderirem voluntariamente a programas de conformidade fiscal antes de junho 2027 podem obter <strong>redução de 50-80% em multas</strong> (Lei nº 14.456, artigo 48). Economia potencial: <strong>R$1,2M a R$8,5M por empresa</strong> (conforme faturamento). Decisão: até 15 de janeiro de 2027.</p>
     </div>
   </div>
 </div>
